@@ -1,0 +1,4 @@
+mujoco==3.3.7
+numpy==2.3.5
+scikit-learn==1.8.0
+Pillow==13.0.0

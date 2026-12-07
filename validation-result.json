@@ -1,0 +1,55 @@
+{
+  "classifier": {
+    "training": 72,
+    "validation": 36,
+    "correct": 36,
+    "confusion": [
+      [
+        18,
+        0
+      ],
+      [
+        0,
+        18
+      ]
+    ]
+  },
+  "cycles": [
+    {
+      "route": "PASS",
+      "probability": 0.0125,
+      "placement_ok": true,
+      "gap_mm": -0.19
+    },
+    {
+      "route": "REWORK",
+      "probability": 0.9794,
+      "placement_ok": true,
+      "gap_mm": -0.18
+    },
+    {
+      "route": "PASS",
+      "probability": 0.0273,
+      "placement_ok": true,
+      "gap_mm": -0.1
+    },
+    {
+      "route": "REWORK",
+      "probability": 0.9673,
+      "placement_ok": true,
+      "gap_mm": -0.18
+    },
+    {
+      "route": "REVIEW",
+      "probability": 0.6057,
+      "placement_ok": true,
+      "gap_mm": -0.1
+    },
+    {
+      "route": "PASS",
+      "probability": 0.0187,
+      "placement_ok": true,
+      "gap_mm": -0.1
+    }
+  ]
+}
